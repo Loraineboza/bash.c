@@ -2,14 +2,6 @@
 
 <img width="700" height="550" alt="demo" src="shell-demo.png" />
 
-**Prompt**
-
-Формат приглашения:
-
-```text
-[username@hostname cwd]$ 
-```
-
 # поддерживаются
 Команды:
    `cd`, `pwd`, `export`, `unset`, `echo`, `exit`

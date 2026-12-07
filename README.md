@@ -38,17 +38,14 @@
 # примеры
 ```bash
 ls | grep ".c"
-```
-```bash
+
 echo hello > out.txt
 cat < out.txt
-```
-```bash
+
 sleep 30 &
 jobs
 fg %1
-```
-```bash
+
 cat << EOF
 line 1
 line 2

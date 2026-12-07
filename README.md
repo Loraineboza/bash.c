@@ -2,11 +2,14 @@
 
 <img width="700" height="550" alt="demo" src="shell-demo.png" />
 
-# поддерживаются
+# поддерживается
 Команды:
    `cd`, `pwd`, `export`, `unset`, `echo`, `exit`
+   
    `alias`, `history`, `type`, `which`
+   
    `kill`, `jobs`, `fg`, `bg`
+   
    `true`, `false`
 Внешние команды через `fork/exec` + поиск по `PATH`
  Операторы:

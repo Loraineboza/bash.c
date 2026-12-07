@@ -5,27 +5,31 @@
 # поддерживается
 Команды:
    `cd`, `pwd`, `export`, `unset`, `echo`, `exit`
-   
    `alias`, `history`, `type`, `which`
-   
    `kill`, `jobs`, `fg`, `bg`
-   
    `true`, `false`
+   
 Внешние команды через `fork/exec` + поиск по `PATH`
  Операторы:
    `;`, `&`, `&&`, `||`, `|`
+   
  Перенаправления:
   `>`, `>>`, `<`, `2>`, `2>>`, `2>&1`, `&>`, `>&`, `<<` (heredoc)
+  
  Подстановки:
    переменные: `$VAR`, `${VAR}`, `$?`, `$$`, `$!`
    command substitution: `$(...)` и обратные кавычки `` `...` ``
+   
  Кавычки и экранирование
  Globbing:
    `*`, `?`, `[]`
+   
  Job control:
    фоновые задачи (`&`), `jobs`, `fg`, `bg`
+   
  Сигналы:
    `Ctrl+C`, `Ctrl+Z`, `Ctrl+D`
+   
  История команд:
    в режиме `USE_READLINE`: стрелки, `Ctrl+R`, Tab completion
    без `USE_READLINE`: история хранится и доступна через builtin `history`
